@@ -1,0 +1,11 @@
+age,education_level,income,employment_status,family_size,region,is_poor
+30,Secondary,200,Part-time,4,Urban,1
+45,Primary,100,Unemployed,5,Rural,1
+25,Higher,800,Full-time,2,Urban,0
+38,None,50,Unemployed,6,Rural,1
+29,Secondary,400,Self-employed,3,Urban,0
+50,Higher,1000,Full-time,2,Rural,0
+22,Primary,90,Unemployed,7,Rural,1
+34,Higher,1200,Full-time,3,Urban,0
+60,None,60,Unemployed,5,Rural,1
+19,Secondary,150,Part-time,4,Urban,1
